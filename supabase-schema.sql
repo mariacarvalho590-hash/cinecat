@@ -4,7 +4,7 @@ CREATE TABLE movies (
   nome VARCHAR(255) NOT NULL,
   genero VARCHAR(100) NOT NULL,
   ano INTEGER NOT NULL,
-  avaliacao DECIMAL(2,1) NOT NULL CHECK (avaliacao >= 0 AND avaliacao <= 10),
+  avaliacao DECIMAL(3,1) NOT NULL CHECK (avaliacao >= 0 AND avaliacao <= 10),
   comentario TEXT,
   assistido_em DATE DEFAULT CURRENT_DATE,
   created_at TIMESTAMPTZ DEFAULT NOW(),
